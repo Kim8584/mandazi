@@ -8,7 +8,6 @@
 
 \title{Mandazi: Atomic Data Settlement via PLONKish-Proved ElGamal over Interledger}
 \author{Kimani\\
-Mungano\\
 \texttt{sknjorogeus2026@usiu.ac.ke}}
 \date{}
 
@@ -22,6 +21,9 @@ In this paper, we introduce \textbf{Mandazi}, an atomic, dual-curve cryptographi
 Our arithmetization utilizes a PLONKish system~\cite{plonk2019} optimized via custom gates and lookup tables to verify a Poseidon-based Merkle membership proof of an authoritative data registry leaf. Concurrently, the circuit enforces an integrated ElGamal-style asymmetric key exchange over an embedded Baby Jubjub twisted Edwards curve, producing a deterministic pseudo-random keystream that encrypts the target data payload. Crucially, the circuit architecture imposes absolute witness cell-binding between the authenticated data registry state and the ciphertext generation layer, precluding malicious data substitution by the seller.
 Finally, the framework cryptographically locks the generated ciphertext against a SHA256-hashed commitment of the ephemeral key exchange point, exposing it directly to the ILP conditional routing rails. We provide a full reference implementation utilizing \texttt{halo2-lib} over the BN254 field, demonstrating that Mandazi achieves highly succinct proving times and constant-time verification suitable for trustless, production-grade decentralized data marketplaces.
 \end{abstract}
+
+\noindent \textbf{Keywords:} PLONKish Arithmetization, Interledger Protocol (ILP), Zero-Knowledge Contingent Payment (ZKCP), ElGamal Encryption, Baby Jubjub, Poseidon Duplex Sponge.
+
 
 \newpage
 
